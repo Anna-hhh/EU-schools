@@ -7,168 +7,13 @@
     <title>European Schools: Georgia</title>
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="style.css">
-    <style>
-        /* Entrance Screen Styles */
-        .entrance-screen {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100vh;
-            background: linear-gradient(135deg, rgba(4, 64, 81, 1) 0%, rgba(6, 106, 127, 1) 50%, rgba(4, 64, 81, 1) 100%);
-            backdrop-filter: blur(20px);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            z-index: 9999;
-            transition: transform 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-            overflow: hidden;
-        }
-
-        .entrance-screen::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: radial-gradient(circle at 20% 80%, rgba(255,255,255,0.15) 0%, transparent 50%),
-                        radial-gradient(circle at 80% 20%, rgba(255,255,255,0.1) 0%, transparent 50%),
-                        radial-gradient(circle at 40% 40%, rgba(255,255,255,0.05) 0%, transparent 50%);
-            animation: floatingOrbs 12s ease-in-out infinite;
-        }
-
-        @keyframes floatingOrbs {
-            0%, 100% { transform: translate(0, 0) scale(1); }
-            25% { transform: translate(15px, -20px) scale(1.1); }
-            50% { transform: translate(-10px, 15px) scale(0.9); }
-            75% { transform: translate(20px, 5px) scale(1.05); }
-        }
-
-        .entrance-content {
-            text-align: center;
-            color: white;
-            animation: fadeInUp 2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-            position: relative;
-            z-index: 2;
-            padding: 3rem 2rem;
-            backdrop-filter: blur(15px);
-            border-radius: 25px;
-            border: 1px solid rgba(255,255,255,0.2);
-            background: rgba(255,255,255,0.08);
-            box-shadow: 0 30px 60px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.2);
-            font-family: Arial, sans-serif;
-        }
-
-        .entrance-content h1 {
-            font-size: 4.2rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-            text-shadow: 0 4px 25px rgba(0,0,0,0.4);
-            background: linear-gradient(135deg, #ffffff 0%, #b3e5fc 50%, #e1f5fe 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            animation: titlePulse 4s ease-in-out infinite alternate;
-            font-family: Arial, sans-serif;
-        }
-
-        @keyframes titlePulse {
-            0% { filter: drop-shadow(0 0 15px rgba(255,255,255,0.4)) brightness(1); }
-            100% { filter: drop-shadow(0 0 25px rgba(255,255,255,0.7)) brightness(1.1); }
-        }
-
-        .entrance-content h2 {
-            font-size: 3rem;
-            font-weight: 400;
-            margin-bottom: 1.5rem;
-            text-shadow: 0 3px 15px rgba(0,0,0,0.4);
-            color: rgba(255,255,255,0.95);
-            animation: subtitleFloat 3s ease-out 0.7s both;
-            font-family: Arial, sans-serif;
-        }
-
-        @keyframes subtitleFloat {
-            0% { opacity: 0; transform: translateY(-30px) scale(0.8); }
-            100% { opacity: 1; transform: translateY(0) scale(1); }
-        }
-
-        .entrance-content p {
-            font-size: 1.8rem;
-            opacity: 0.85;
-            font-weight: 300;
-            color: rgba(255,255,255,0.85);
-            animation: welcomeFade 3s ease-out 1.2s both;
-            position: relative;
-            font-family: Arial, sans-serif;
-        }
-
-        @keyframes welcomeFade {
-            0% { opacity: 0; transform: translateY(20px) scale(0.9); }
-            100% { opacity: 0.85; transform: translateY(0) scale(1); }
-        }
-
-        .entrance-content::after {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: conic-gradient(from 180deg, transparent, rgba(255,255,255,0.08), transparent);
-            animation: rotateReverse 25s linear infinite;
-            z-index: -1;
-        }
-
-        @keyframes rotateReverse {
-            0% { transform: rotate(360deg); }
-            100% { transform: rotate(0deg); }
-        }
-
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .main-content {
-            position: relative;
-            z-index: 1;
-        }
-
-        @media (max-width: 768px) {
-            .entrance-content h1 {
-                font-size: 2.5rem;
-            }
-            .entrance-content h2 {
-                font-size: 1.8rem;
-            }
-            .entrance-content p {
-                font-size: 1.2rem;
-            }
-        }
-    </style>
 
 </head>
 
 <body>
-    <!-- Entrance Screen -->
-    <div class="entrance-screen" id="entranceScreen">
-        <div class="entrance-content">
-            <h1>European Schools</h1>
-            <h2>Georgia</h2>
-        </div>
-    </div>
 
     <!-- Main Website Content -->
     <div class="main-content" id="mainContent">
-        <div class="cursor"></div>
-        <div class="cursor cursor2"></div>
         <script src="script.js"></script>
     <div class="slider-main">
         <ul class='slider'>
@@ -246,9 +91,6 @@
                         <span class="georgian" onclick="setLanguage('ka')"></span>
                     </li>
                 </ol>
-            </div>
-            <div class="profile-section">
-                <a href="https://guns.lol/anna_nas"> <img src="gifuh.gif" class="profile-icon" alt="Profile"> </a>
             </div>
         </div>
     </header>
@@ -357,19 +199,6 @@
         </div>
     </footer>
     </div> <!-- End main-content -->
-
-    <script>
-        // Entrance animation
-        window.addEventListener('load', function() {
-            setTimeout(function() {
-                const entranceScreen = document.getElementById('entranceScreen');
-                entranceScreen.style.transform = 'translateY(-100%)';
-                setTimeout(function() {
-                    entranceScreen.style.display = 'none';
-                }, 1500); // Wait for smooth transition to complete
-            }, 3000); // Show entrance for 3 seconds
-        });
-    </script>
 </body>
 
 </html>
